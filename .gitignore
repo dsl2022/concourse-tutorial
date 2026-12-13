@@ -5,3 +5,5 @@ credentials.yml
 tmp
 vendor/*
 site
+config.bat
+node_modules
